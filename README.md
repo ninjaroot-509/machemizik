@@ -19,34 +19,34 @@ APK: [Download on Google Drive](https://drive.google.com/file/d/1g1KJAXLfmbMMFIT
 
 # Installation
 
-First, make sure you have Expo CLI installed:
+Based on [jsxclan/MacheMizik](https://github.com/jsxclan/MacheMizik). The historical SDK 41 setup below requires a compatible Expo client and an isolated legacy Node environment. Avoid installing the deprecated CLI globally.
 
 ```
-npm install -g expo-cli
+node --version
 ```
 
 Clone:
 
 ```
-git clone https://github.com/jsxclan/MacheMizik.git
+git clone https://github.com/ninjaroot-509/machemizik.git
 ```
 
 Navigate to the project directory:
 
 ```
-cd MacheMizik
+cd machemizik
 ```
 
 Install:
 
 ```
-npm install || yarn || yarn install
+npm install
 ```
 
 Run Project Locally:
 
 ```
-expo start || npm run start || yarn start
+npm start
 ```
 
 # Features
