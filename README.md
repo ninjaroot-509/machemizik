@@ -46,7 +46,7 @@ npm install
 Run Project Locally:
 
 ```
-npm start
+npx --yes expo-cli@6.3.12 start
 ```
 
 # Features
